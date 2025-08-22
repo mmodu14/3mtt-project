@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+            margin-top: 20px;
+        }
+        
+        nav li {
+            margin: 0 20px;
+            font-size: 1.2rem;
+            font-weight: 500;
+            padding: 8px 15px;
+            border-radius: 20px;
+            background-color: rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        nav li:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        section {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f1f1f1;
+        }
+        
+        .profile-icon {
+            font-size: 100px;
+            text-align: center;
+            margin: 20px 0;
+            color: #6a11cb;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        ul {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #2c3e50;
+            color: white;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+        
+        .bio-section, .hobbies-section {
+            flex: 1;
+            min-width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Profile</h1>
+        <nav>
+            <ul>
+                <li>About Me</li>
+                <li>Hobbies</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="bio-section">
+            <h2>About Me</h2>
+            <div class="profile-icon">👤</div>
+            <p>Hello! I'm a web development enthusiast currently learning HTML. I enjoy creating clean, semantic web pages and continuously improving my coding skills.</p>
+            <p>I believe in the power of technology to transform lives and am excited to be part of this ever-evolving field.</p>
+        </section>
+
+        <section class="hobbies-section">
+            <h2>My Hobbies</h2>
+            <ul>
+                <li>Coding and web development</li>
+                <li>Reading technology blogs</li>
+                <li>Outdoor photography</li>
+                <li>Hiking and nature walks</li>
+                <li>Playing musical instruments</li>
+            </ul>
+        </section>
+    </div>
+
+    <section>
+        <h2>My Goals</h2>
+        <p>I'm currently focused on mastering front-end development and plan to learn JavaScript next. My long-term goal is to become a full-stack developer and work on projects that make a positive impact on society.</p>
+    </section>
+
+    <footer>
+        <p>Contact me at: alimmodu127@gmail.com</p>
+        <p>Social: @alimmodu127</p>
+    </footer>
+</body>
+</html>
